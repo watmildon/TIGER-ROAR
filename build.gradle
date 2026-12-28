@@ -58,6 +58,12 @@ test {
     }
 }
 
+// Ship the licence texts inside the plugin jar: ours, and those of borrowed work.
+jar {
+    from('LICENSE') { into 'META-INF' }
+    from('licenses') { into 'META-INF/licenses' }
+}
+
 sourceSets {
     test {
         resources {

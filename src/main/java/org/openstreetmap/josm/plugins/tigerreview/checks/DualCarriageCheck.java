@@ -1,4 +1,4 @@
-// License: GPL. For details, see LICENSE file.
+// License: MIT. For details, see LICENSE file.
 package org.openstreetmap.josm.plugins.tigerreview.checks;
 
 import java.util.HashSet;

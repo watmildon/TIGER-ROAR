@@ -55,3 +55,9 @@ The Single Review tab includes a quick-tag panel with surface (`paved`, `unpaved
 * [Key:tiger:reviewed](https://wiki.openstreetmap.org/wiki/Key:tiger:reviewed) - tag documentation
 * [TIGERMap](https://watmildon.github.io/TIGERMap/) - web map for finding unreviewed TIGER roads
 * [NAD ESRI endpoint](https://services6.arcgis.com/Do88DoK2xjTUCXd1/arcgis/rest/services/USA_NAD_Addresses/FeatureServer/0) - National Address Database API
+
+## License
+
+[MIT](LICENSE). The street name abbreviation tables are ported from [OSM-address-parser](https://github.com/allisonwhilden/OSM-address-parser), also MIT ([licenses/](licenses/)).
+
+The `.osm` files in [test-data/](test-data/) that are extracts of OpenStreetMap are © OpenStreetMap contributors, ODbL.
